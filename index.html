@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b22">
+<meta name="description" content="Manta Sky vacation home in Punta Arrecife, Jaramijó, Manabí, Ecuador. Two air-conditioned bedrooms, new furnishings and a guide to local beaches.">
+<title>Manta Sky | Live the Moment, Vive Manta</title>
+<link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071b22;--deep:#0c2930;--teal:#16444b;--sand:#e7d6b2;--gold:#c7a66a;--cream:#f7f5ef;--ink:#183139;--muted:#64777a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+.topline{background:#06151b;color:#e7d6b2;text-align:center;padding:9px 15px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+header{height:82px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1160px)/2));position:sticky;top:0;z-index:10;box-shadow:0 4px 22px #09252b0b}
+.brand img{width:145px;height:65px;object-fit:contain}.nav{display:flex;align-items:center;gap:25px;font-size:12px;font-weight:700;letter-spacing:.04em}.nav a:hover{color:#a47e3f}.nav .cta{background:var(--navy);color:white;padding:13px 18px;border-radius:2px}.lang{display:flex;gap:8px;font-size:11px;font-weight:700}.lang button{border:0;background:none;color:#829194;cursor:pointer;padding:7px}.lang button.active{color:#9b763c;border-bottom:2px solid var(--gold)}
+.hero{min-height:690px;position:relative;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#06191de8 0%,#09232b9c 48%,#09232b20 100%),url('assets/camino-urbanizacion.jpg') center 48%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#06191d80,transparent 45%);pointer-events:none}.hero-content{position:relative;z-index:1;padding:95px 0 125px}.eyebrow{font-size:10px;letter-spacing:.24em;font-weight:700;color:var(--sand);text-transform:uppercase}.hero h1{font:600 clamp(48px,7vw,84px)/1.02 "Playfair Display",serif;max-width:700px;margin:24px 0}.hero h1 em{color:#e2c48c}.hero p.lead{font-size:16px;line-height:1.8;max-width:510px;color:#edf0ec}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{padding:15px 21px;background:var(--gold);color:#152a2d;font-size:12px;font-weight:700;letter-spacing:.06em}.btn.outline{border:1px solid #ffffff90;background:transparent;color:white}.hero-foot{position:absolute;z-index:2;bottom:27px;left:50%;transform:translateX(-50%);width:min(1160px,calc(100% - 44px));display:flex;justify-content:space-between;color:#f4e9d4;font-size:10px;letter-spacing:.2em}
+section{padding:94px 0}.section-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#9b783e;font-weight:700}.section-title{font:600 clamp(34px,4.2vw,53px)/1.12 "Playfair Display",serif;margin:15px 0 20px;color:var(--navy)}.section-copy{font-size:15px;line-height:1.9;color:#5c7072;max-width:640px}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.intro-photo{height:440px;position:relative}.intro-photo img{width:100%;height:100%;object-fit:cover}.photo-tag{position:absolute;bottom:18px;left:18px;background:#fff;padding:13px 16px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.highlights{background:#0b252c;color:white;padding:35px 0}.highlight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:35px}.highlight{display:flex;gap:16px;align-items:flex-start}.highlight b{color:var(--gold);font:italic 24px "Playfair Display"}.highlight strong{display:block;font:500 19px "Playfair Display";margin-bottom:7px}.highlight span{font-size:12px;line-height:1.7;color:#b8c8c6}
+.home{background:#fff}.home-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gallery img{width:100%;height:230px;object-fit:cover}.gallery img:first-child{grid-column:span 2;height:310px}.amenities{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin-top:25px}.amenities span{font-size:12px;color:#4c6669}.amenities span:before{content:"✦";color:#b28c50;margin-right:9px}
+.video-section{background:#e9e5da}.video-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}.video-card{background:#fff;padding:10px}.video-card video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#10272c}.video-card h3{font:500 20px "Playfair Display";margin:14px 10px 4px}.video-card p{font-size:12px;color:var(--muted);margin:0 10px 12px;line-height:1.6}
+.destinations{background:var(--navy);color:#fff}.destinations .section-title{color:#fff}.destinations .section-copy{color:#b9c9c8}.destination-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:35px}.destination{padding:22px;background:#12343b;border:1px solid #ffffff13;min-height:100px}.destination small{color:var(--gold);font-size:10px;letter-spacing:.14em}.destination h3{font:500 20px "Playfair Display";margin:9px 0 0}.guide-image{margin-top:34px;max-width:430px}.guide-image img{width:100%;height:auto;display:block}
+.destination{display:block;width:100%;text-align:left;color:#fff;font:inherit;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.destination:hover,.destination:focus-visible{transform:translateY(-3px);background:#19434b;border-color:var(--gold);outline:none}
+.destination-action{display:block;margin-top:13px;color:#e4c78f;font-size:10px;font-weight:700;letter-spacing:.04em}
+.destination-modal[hidden]{display:none}
+.destination-modal{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px}
+.destination-modal-backdrop{position:absolute;inset:0;background:#06171de8}
+.destination-modal-panel{position:relative;z-index:1;width:min(620px,100%);max-height:min(86vh,780px);overflow:auto;background:#f8f6f0;padding:38px 34px 30px;box-shadow:0 25px 90px #0006}
+.destination-close{position:absolute;right:14px;top:10px;border:0;background:transparent;font-size:32px;line-height:1;color:#24434a;cursor:pointer}
+.destination-modal-kicker{font-size:10px;letter-spacing:.18em;font-weight:700;color:#98733d}
+.destination-modal-panel h3{font:600 clamp(30px,5vw,42px)/1.1 "Playfair Display",serif;color:var(--navy);margin:14px 0}
+.destination-modal-panel p{font-size:14px;line-height:1.85;color:#52686b}
+.destination-modal-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.destination-modal-links a{background:#12343b;color:white;padding:13px 15px;font-size:11px;font-weight:700;letter-spacing:.03em}
+.destination-modal-links a:hover{background:#9b783e}
+.destination-modal-panel .destination-note{font-size:11px;border-top:1px solid #ddd5c6;padding-top:14px;margin-top:22px}
+@media(max-width:600px){.destination-modal-panel{padding:34px 22px 24px}.destination-modal-links{display:grid}.destination-modal-links a{text-align:center}}
+
+.food{background:#f4f0e6}.food-card{background:#fff;padding:28px;border-left:3px solid var(--gold);max-width:780px;margin-top:28px}.food-card p{font-size:13px;line-height:1.8;color:#657679;margin:0}.delivery-image{display:block;width:min(100%,520px);height:auto;margin:22px auto 0}
+.booking{background:linear-gradient(120deg,#0a252d,#17444b);color:white;text-align:center}.booking .section-title{color:white}.booking .section-copy{color:#c2d0cc;margin:0 auto}.booking .actions{justify-content:center}.contact-note{font-size:11px;color:#d6dfdc;margin-top:18px}
+.community{background:#f7f5ef}.community-gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0}.community-gallery figure{margin:0;background:#fff;padding:10px}.community-gallery img{width:100%;height:340px;object-fit:cover;display:block}.community-gallery figcaption{padding:12px 5px 5px;font:500 18px "Playfair Display";color:var(--navy)}.location-panel{background:#fff;padding:34px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center;border-top:3px solid var(--gold);margin-top:28px}.location-panel h3{font:500 27px/1.2 "Playfair Display";color:var(--navy);margin:12px 0}.location-panel p{font-size:13px;line-height:1.8;color:#5c7072}.location-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.location-links a{background:var(--navy);color:#fff;padding:12px 15px;font-size:11px;font-weight:700}.location-facts{display:grid;gap:12px}.location-facts div{background:#f4f0e6;padding:16px;display:flex;flex-direction:column;gap:5px}.location-facts strong{font:600 29px "Playfair Display";color:#9b783e}.location-facts span{font-size:11px;color:#4c6669}
+footer{background:#06171d;color:#b8c5c2;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{display:flex;align-items:center;gap:15px}.footer-brand img{width:90px;height:55px;object-fit:contain}.footer-brand span{font:italic 16px "Playfair Display";color:#e3d0aa}.footer-small{font-size:10px;line-height:1.8;text-align:right}
+@media(max-width:850px){header{height:auto;min-height:75px;flex-wrap:wrap;padding:8px 20px}.nav{order:3;width:100%;overflow:auto;padding:10px 0;gap:17px}.nav a{white-space:nowrap}.brand img{width:120px}.hero{min-height:610px}.intro-grid,.home-grid{grid-template-columns:1fr;gap:35px}.intro-photo{height:330px}.highlight-grid{grid-template-columns:1fr;gap:22px}.destination-grid{grid-template-columns:1fr 1fr}.video-grid{grid-template-columns:1fr}.community-gallery{grid-template-columns:1fr}.community-gallery img{height:260px}.location-panel{grid-template-columns:1fr;padding:24px}.gallery img{height:180px}.gallery img:first-child{height:250px}section{padding:70px 0}}
+@media(max-width:480px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:49px}.hero-content{padding:80px 0 110px}.destination-grid{grid-template-columns:1fr}.footer-inner{align-items:flex-start;flex-direction:column}.footer-small{text-align:left}.lang{margin-left:auto}.nav{font-size:11px}}
+
+.solar{background:#f7f5ef}.solar-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.solar-photo img{width:100%;height:430px;object-fit:cover;object-position:center 46%;display:block;box-shadow:0 18px 45px #071b2220}.solar-note{display:inline-block;margin-top:22px;padding:11px 15px;border-left:3px solid var(--gold);background:#fff;font-size:12px;color:#4c6669}
+@media(max-width:850px){.solar-grid{grid-template-columns:1fr;gap:30px}.solar-photo img{height:330px}}
+
+</style>
+</head>
+<body>
+<div class="topline" data-es="Punta Arrecife · Jaramijó · Manabí · Ecuador" data-en="Punta Arrecife · Jaramijó · Manabí · Ecuador">Punta Arrecife · Jaramijó · Manabí · Ecuador</div>
+<header>
+<a class="brand" href="#inicio"><img src="assets/logo.webp" alt="Manta Sky"></a>
+<nav class="nav">
+<a href="#experiencia" data-es="La experiencia" data-en="The experience">La experiencia</a>
+<a href="#casa" data-es="La casa" data-en="The home">La casa</a>
+<a href="#videos" data-es="Videos" data-en="Videos">Videos</a>
+<a href="#amenidades" data-es="Urbanización" data-en="Community">Urbanización</a>
+<a href="#destino" data-es="Manabí" data-en="Manabí">Manabí</a>
+<a href="#sabores" data-es="Sabores locales" data-en="Local food">Sabores locales</a>
+<a class="cta" href="#reservas" data-es="Consultar estadía ↗" data-en="Ask about a stay ↗">Consultar estadía ↗</a>
+</nav>
+<div class="lang"><button class="active" data-lang="es">ES</button><span>/</span><button data-lang="en">EN</button></div>
+</header>
+<main>
+<section class="hero" id="inicio">
+<div class="wrap hero-content">
+<div class="eyebrow" data-es="TU PRÓXIMA ESCAPADA ES AQUÍ · ECUADOR" data-en="YOUR NEXT GETAWAY IS HERE · ECUADOR">TU ESCAPADA COSTERA · ECUADOR</div>
+<h1 data-es="El mar cerca.<br><em>La calma contigo.</em>" data-en="The coast nearby.<br><em>Relaxation with you.</em>">El mar cerca.<br><em>La calma contigo.</em></h1>
+<p class="lead" data-es="Descubre Manta Sky: un espacio cómodo y contemporáneo para descansar, compartir y explorar la costa de Manabí." data-en="Discover Manta Sky: a comfortable, contemporary place to unwind, spend time together and explore the coast of Manabí.">Descubre Manta Sky: un espacio cómodo y contemporáneo para descansar, compartir y explorar la costa de Manabí.</p>
+<div class="actions"><a class="btn" href="#reservas" data-es="PLANEA TU ESTADÍA ↗" data-en="PLAN YOUR STAY ↗">PLANEA TU ESTADÍA ↗</a><a class="btn outline" href="#casa" data-es="CONOCE LA CASA ↓" data-en="EXPLORE THE HOME ↓">CONOCE LA CASA ↓</a></div>
+</div><div class="hero-foot"><span>MANTA SKY</span><span>LIVE THE MOMENT · VIVE MANTA</span></div>
+</section>
+<section id="experiencia">
+<div class="wrap intro-grid">
+<div><div class="section-kicker" data-es="BIENVENIDO A MANTA SKY" data-en="WELCOME TO MANTA SKY">BIENVENIDO A MANTA SKY</div>
+<h2 class="section-title" data-es="Un lugar para bajar el ritmo y <em>vivir el momento.</em>" data-en="A place to slow down and <em>live the moment.</em>">Un lugar para bajar el ritmo y <em>vivir el momento.</em></h2>
+<p class="section-copy" data-es="Manta Sky te invita a disfrutar la costa ecuatoriana con la comodidad de un hogar, espacios para compartir y la libertad de descubrir los paisajes, playas y experiencias de Manabí." data-en="Manta Sky invites you to enjoy Ecuador's coast with the comfort of a home, spaces to connect, and the freedom to discover Manabí's landscapes, beaches and experiences.">Manta Sky te invita a disfrutar la costa ecuatoriana con la comodidad de un hogar, espacios para compartir y la libertad de descubrir los paisajes, playas y experiencias de Manabí.</p>
+<div class="section-kicker" style="margin-top:28px">LIVE THE MOMENT, <i>VIVE MANTA.</i></div></div>
+<div class="intro-photo"><img src="assets/camino-urbanizacion.jpg" alt="Camino y áreas de la urbanización de Manta Sky"><div class="photo-tag" data-es="Punta Arrecife · Jaramijó" data-en="Punta Arrecife · Jaramijó">Punta Arrecife · Jaramijó</div></div>
+</div></section>
+<div class="highlights"><div class="wrap highlight-grid">
+<div class="highlight"><b>01</b><div><strong data-es="Ambientes acogedores" data-en="Welcoming spaces">Ambientes acogedores</strong><span data-es="Espacios luminosos, tonos cálidos y detalles para sentirse en casa." data-en="Bright spaces, warm tones and thoughtful details that feel like home.">Espacios luminosos, tonos cálidos y detalles para sentirse en casa.</span></div></div>
+<div class="highlight"><b>02</b><div><strong data-es="Comodidad para compartir" data-en="Comfort to share">Comodidad para compartir</strong><span data-es="Dormitorio, baño, sala y comedor equipados para una estancia relajada." data-en="Bedroom, bathroom, living and dining areas for a relaxed stay.">Dormitorio, baño, sala y comedor equipados para una estancia relajada.</span></div></div>
+<div class="highlight"><b>03</b><div><strong data-es="Manabí por descubrir" data-en="Discover Manabí">Manabí por descubrir</strong><span data-es="Playas, naturaleza, gastronomía y experiencias junto al Pacífico." data-en="Beaches, nature, local food and experiences by the Pacific.">Playas, naturaleza, gastronomía y experiencias junto al Pacífico.</span></div></div>
+</div></div>
+<section class="home" id="casa"><div class="wrap home-grid">
+<div><div class="section-kicker" data-es="ESPACIOS DE MANTA SKY" data-en="MANTA SKY SPACES">ESPACIOS DE MANTA SKY</div>
+<h2 class="section-title" data-es="Tu espacio para descansar." data-en="Your place to unwind.">Tu espacio para descansar.</h2>
+<p class="section-copy" data-es="Manta Sky cuenta con dos habitaciones: una habitación master con baño privado y una segunda habitación con acceso al baño social. Cada dormitorio tiene aire acondicionado, al igual que la sala y el comedor. Todo el mobiliario, los enseres y los utensilios son nuevos, listos para estrenar. La cocina dispone de una refrigeradora amplia." data-en="Manta Sky has two bedrooms: a master bedroom with a private bathroom and a second bedroom with access to the shared bathroom. Each bedroom has air conditioning, as do the living and dining areas. All furniture, household items and kitchenware are brand new and ready for your stay. The kitchen also features a spacious refrigerator.">Manta Sky cuenta con dos habitaciones: una habitación master con baño privado y una segunda habitación con acceso al baño social. Cada dormitorio tiene aire acondicionado, al igual que la sala y el comedor. Todo el mobiliario, los enseres y los utensilios son nuevos, listos para estrenar. La cocina dispone de una refrigeradora amplia.</p>
+<div class="amenities">
+<span data-es="Aire acondicionado en cada habitación" data-en="Air conditioning in each bedroom">Aire acondicionado en cada habitación</span>
+<span data-es="Aire acondicionado en sala y comedor" data-en="Air conditioning in living and dining areas">Aire acondicionado en sala y comedor</span>
+<span data-es="2 habitaciones" data-en="2 bedrooms">2 habitaciones</span>
+<span data-es="Habitación master con baño privado" data-en="Master bedroom with private bathroom">Habitación master con baño privado</span>
+<span data-es="Segundo dormitorio" data-en="Second bedroom">Segundo dormitorio</span>
+<span data-es="Baño social" data-en="Shared bathroom">Baño social</span>
+<span data-es="Refrigeradora amplia" data-en="Spacious refrigerator">Refrigeradora amplia</span>
+<span data-es="Mobiliario y enseres nuevos" data-en="Brand-new furniture and household items">Mobiliario y enseres nuevos</span>
+<span data-es="Utensilios de cocina nuevos" data-en="Brand-new kitchenware">Utensilios de cocina nuevos</span>
+<span data-es="Sala y comedor" data-en="Living and dining areas">Sala y comedor</span>
+<span data-es="Cocina equipada" data-en="Equipped kitchen">Cocina equipada</span>
+<span data-es="Dispositivo Alexa" data-en="Alexa smart speaker">Dispositivo Alexa</span>
+</div>
+</div>
+<div class="gallery">
+<img src="assets/sala-television.png" alt="Sala con televisor y área de estar de Manta Sky" loading="lazy">
+<img src="assets/comedor-mesa.jpg" alt="Comedor preparado para los huéspedes" loading="lazy">
+<img src="assets/cama-habitacion.jpg" alt="Cama de la habitación de Manta Sky" loading="lazy">
+<img src="assets/habitacion-armario.jpg" alt="Armario de madera de la habitación" loading="lazy">
+<img src="assets/cocina-real.png" alt="Cocina de Manta Sky" loading="lazy">
+<img src="assets/bano-lavamanos.jpg" alt="Lavamanos y espejo del baño" loading="lazy">
+<img src="assets/bano-ducha-actual.jpg" alt="Ducha con mampara de vidrio" loading="lazy">
+<img src="assets/bano-completo-actual.jpg" alt="Vista del baño completo" loading="lazy">
+<img src="assets/alexa-smart-speaker.png" alt="Dispositivo inteligente Alexa disponible en la propiedad" loading="lazy">
+<img src="assets/area-exterior-verde.png" alt="Área exterior verde de la urbanización" loading="lazy">
+</div>
+</div></section>
+
+<section class="solar" id="energia-solar"><div class="wrap solar-grid">
+<div class="solar-photo"><img src="assets/energia-solar-manta-sky.webp" alt="Paneles solares instalados en la vivienda Manta Sky" loading="lazy"></div>
+<div><div class="section-kicker" data-es="CONFORT CON ENERGÍA RENOVABLE" data-en="COMFORT WITH RENEWABLE ENERGY">CONFORT CON ENERGÍA RENOVABLE</div>
+<h2 class="section-title" data-es="Energía solar en Manta Sky." data-en="Solar energy at Manta Sky.">Energía solar en Manta Sky.</h2>
+<p class="section-copy" data-es="Nuestra vivienda cuenta con paneles solares que aprovechan la energía del sol y contribuyen al suministro eléctrico del hogar. Una característica que complementa el confort de Manta Sky y nuestro compromiso con un uso más consciente de la energía." data-en="Our home features solar panels that harness the sun's energy and contribute to the home's electricity supply. A feature that complements the comfort of Manta Sky and our commitment to more conscious energy use.">Nuestra vivienda cuenta con paneles solares que aprovechan la energía del sol y contribuyen al suministro eléctrico del hogar. Una característica que complementa el confort de Manta Sky y nuestro compromiso con un uso más consciente de la energía.</p>
+<div class="solar-note" data-es="Paneles solares instalados en la vivienda" data-en="Solar panels installed at the home">Paneles solares instalados en la vivienda</div></div>
+</div></section>
+<section class="video-section" id="videos"><div class="wrap">
+<div class="section-kicker" data-es="MIRA MANTA SKY EN VIDEO" data-en="SEE MANTA SKY IN VIDEO">MIRA MANTA SKY EN VIDEO</div>
+<h2 class="section-title" data-es="Un vistazo más cercano." data-en="A closer look.">Un vistazo más cercano.</h2>
+<p class="section-copy" data-es="Videos originales para conocer el entorno residencial, la piscina y el dormitorio principal." data-en="Original videos showing the residential surroundings, swimming pool and master bedroom.">Videos originales para conocer el entorno residencial, la piscina y el dormitorio principal.</p>
+<div class="video-grid">
+<div class="video-card"><video controls playsinline preload="metadata" poster="assets/pool.webp"><source src="assets/pool-tour.mp4" type="video/mp4"></video><h3 data-es="Piscina y área exterior" data-en="Pool and outdoor area">Piscina y área exterior</h3><p data-es="Video real del área de piscina del conjunto residencial." data-en="Real video of the residential complex pool area.">Video real del área de piscina del conjunto residencial.</p></div>
+<div class="video-card"><video controls playsinline preload="metadata"><source src="assets/recorrido-habitacion-master.mp4" type="video/mp4"></video><h3 data-es="Recorrido del dormitorio principal" data-en="Master bedroom walkthrough">Recorrido del dormitorio principal</h3><p data-es="Video nuevo del recorrido por la habitación principal de Manta Sky." data-en="New video walkthrough of the Manta Sky master bedroom.">Video nuevo del recorrido por la habitación principal de Manta Sky.</p></div>
+<div class="video-card"><video controls playsinline preload="metadata" poster="assets/club-playa-poster.jpg"><source src="assets/club-playa-agua-mar.mp4" type="video/mp4"></video><h3 data-es="Club de playa: piscina natural de agua de mar" data-en="Beach club: natural seawater pool">Club de playa: piscina natural de agua de mar</h3><p data-es="Un espacio especial para disfrutar del ambiente del océano y relajarse junto al mar." data-en="A special place to enjoy the ocean atmosphere and relax by the sea.">Un espacio especial para disfrutar del ambiente del océano y relajarse junto al mar.</p></div>
+<div class="video-card"><video controls playsinline preload="metadata" poster="assets/piscinas-etapas-poster.jpg"><source src="assets/piscinas-etapas.mp4" type="video/mp4"></video><h3 data-es="Piscinas de las etapas" data-en="Pools in the residential stages">Piscinas de las etapas</h3><p data-es="Cada etapa cuenta con su propia piscina y área social para residentes." data-en="Each residential stage has its own swimming pool and social area for residents.">Cada etapa cuenta con su propia piscina y área social para residentes.</p></div>
+<div class="video-card"><video controls playsinline preload="metadata" poster="assets/urbanizacion-poster.jpg"><source src="assets/recorrido-urbanizacion.mp4" type="video/mp4"></video><h3 data-es="Recorrido por la urbanización" data-en="A tour of the residential community">Recorrido por la urbanización</h3><p data-es="Conoce las calles y el entorno de Punta Arrecife." data-en="See the streets and surroundings of Punta Arrecife.">See the streets and surroundings of Punta Arrecife.</p></div>
+</div></div></section>
+<section class="community" id="amenidades"><div class="wrap">
+<div class="section-kicker" data-es="MÁS QUE UN ALOJAMIENTO" data-en="MORE THAN A PLACE TO STAY">MÁS QUE UN ALOJAMIENTO</div>
+<h2 class="section-title" data-es="Disfruta Punta Arrecife." data-en="Enjoy Punta Arrecife.">Disfruta Punta Arrecife.</h2>
+<p class="section-copy" data-es="Manta Sky está dentro de Punta Arrecife, una urbanización privada junto al mar. Cada etapa cuenta con su propia piscina y área social. Además, el club de playa ofrece una experiencia diferente: una piscina natural con agua de mar, para disfrutar del entorno costero de una manera especial." data-en="Manta Sky is located within Punta Arrecife, a private residential community by the sea. Each stage has its own swimming pool and social area. The beach club also offers a distinctive experience: a natural pool filled with seawater, letting guests enjoy the coastal setting in a special way.">Manta Sky está dentro de Punta Arrecife, una urbanización privada junto al mar. Cada etapa cuenta con su propia piscina y área social. Además, el club de playa ofrece una experiencia diferente: una piscina natural con agua de mar, para disfrutar del entorno costero de una manera especial.</p>
+<div class="community-gallery">
+<figure><img src="assets/club-playa-piscina.jpg" alt="Piscina del club de playa de Punta Arrecife" loading="lazy"><figcaption data-es="Club de playa" data-en="Beach club">Club de playa</figcaption></figure>
+<figure><img src="assets/piscina-etapa.jpg" alt="Piscina y área social de una etapa de Punta Arrecife" loading="lazy"><figcaption data-es="Piscina de una etapa residencial" data-en="Residential stage swimming pool">Piscina de una etapa residencial</figcaption></figure>
+</div>
+<div class="location-panel">
+<div><div class="section-kicker" data-es="UBICACIÓN ESTRATÉGICA" data-en="CONVENIENT LOCATION">UBICACIÓN ESTRATÉGICA</div>
+<h3 data-es="Cerca de los principales puntos de llegada a Manta." data-en="Close to Manta’s main arrival points.">Cerca de los principales puntos de llegada a Manta.</h3>
+<p data-es="Punta Arrecife se ubica en el km 2,5 de la vía Manta–Jaramijó. Como referencia, el trayecto en vehículo es de aproximadamente 8 minutos al Aeropuerto Internacional Eloy Alfaro y 10 minutos al Terminal Terrestre de Manta. El tiempo puede variar según el tráfico y el punto exacto de salida dentro de la urbanización." data-en="Punta Arrecife is located at km 2.5 on the Manta–Jaramijó road. As a guide, the drive is approximately 8 minutes to Eloy Alfaro International Airport and 10 minutes to Manta’s Bus Terminal. Travel times may vary with traffic and the exact starting point within the community.">Punta Arrecife se ubica en el km 2,5 de la vía Manta–Jaramijó. Como referencia, el trayecto en vehículo es de aproximadamente 8 minutos al Aeropuerto Internacional Eloy Alfaro y 10 minutos al Terminal Terrestre de Manta. El tiempo puede variar según el tráfico y el punto exacto de salida dentro de la urbanización.</p>
+<div class="location-links">
+<a href="https://www.google.com/maps/dir/?api=1&origin=Punta+Arrecife,+Km+2.5+Via+Manta+Jaramijo,+Ecuador&destination=Aeropuerto+Internacional+Eloy+Alfaro,+Manta,+Ecuador" target="_blank" rel="noopener" data-es="Cómo llegar al aeropuerto ↗" data-en="Directions to the airport ↗">Cómo llegar al aeropuerto ↗</a>
+<a href="https://www.google.com/maps/dir/?api=1&origin=Punta+Arrecife,+Km+2.5+Via+Manta+Jaramijo,+Ecuador&destination=Terminal+Terrestre+de+Manta,+Ecuador" target="_blank" rel="noopener" data-es="Cómo llegar al terminal ↗" data-en="Directions to the bus terminal ↗">Cómo llegar al terminal ↗</a>
+</div></div>
+<div class="location-facts">
+<div><strong>8 min</strong><span data-es="Aeropuerto Internacional Eloy Alfaro" data-en="Eloy Alfaro International Airport">Aeropuerto Internacional Eloy Alfaro</span></div>
+<div><strong>10 min</strong><span data-es="Terminal Terrestre de Manta" data-en="Manta Bus Terminal">Terminal Terrestre de Manta</span></div>
+<div><strong>Km 2,5</strong><span data-es="Vía Manta–Jaramijó" data-en="Manta–Jaramijó road">Vía Manta–Jaramijó</span></div>
+</div></div></div></section>
+
+<section class="destinations" id="destino"><div class="wrap">
+<div class="section-kicker" data-es="DESCUBRE LOS ALREDEDORES" data-en="EXPLORE THE SURROUNDINGS">DESCUBRE LOS ALREDEDORES</div>
+<h2 class="section-title" data-es="Manabí te espera." data-en="Manabí is waiting.">Manabí te espera.</h2>
+<p class="section-copy" data-es="Explora playas, paisajes y experiencias que forman parte de la riqueza natural y turística de la costa manabita." data-en="Explore beaches, landscapes and experiences that make the Manabí coast special.">Explora playas, paisajes y experiencias que forman parte de la riqueza natural y turística de la costa manabita.</p>
+<div class="destination-grid">
+<button class="destination" type="button" data-destination="elsombrerito" aria-haspopup="dialog">
+<small>01</small><h3>El Sombrerito</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="salango" aria-haspopup="dialog">
+<small>02</small><h3>Salango</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="puertolopez" aria-haspopup="dialog">
+<small>03</small><h3>Puerto López</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="arcodelamor" aria-haspopup="dialog">
+<small>04</small><h3>El Arco del Amor</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="ayampe" aria-haspopup="dialog">
+<small>05</small><h3>Ayampe</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="canaveral" aria-haspopup="dialog">
+<small>06</small><h3>Cañaveral</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="canoa" aria-haspopup="dialog">
+<small>07</small><h3>Canoa · Skydive Garrapateros</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="sanlorenzo" aria-haspopup="dialog">
+<small>08</small><h3>Playa San Lorenzo</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+<button class="destination" type="button" data-destination="machalilla" aria-haspopup="dialog">
+<small>09</small><h3>Parque Nacional Machalilla</h3><span class="destination-action" data-es="Ver reseña, fotos y ubicación →" data-en="Read, photos & location →">Ver reseña, fotos y ubicación →</span>
+</button>
+</div>
+<div class="guide-image"><img src="assets/manabi-guide.webp" alt="Guía visual de playas y destinos de Manabí" loading="lazy"></div> 
+<div class="destination-modal" id="destinationModal" role="dialog" aria-modal="true" aria-labelledby="destinationTitle" hidden>
+ <div class="destination-modal-backdrop" data-close-destination></div>
+ <div class="destination-modal-panel">
+  <button class="destination-close" type="button" aria-label="Cerrar" data-close-destination>×</button>
+  <div class="destination-modal-kicker" data-es="GUÍA DE MANABÍ · MANTA SKY" data-en="MANABÍ GUIDE · MANTA SKY">GUÍA DE MANABÍ · MANTA SKY</div>
+  <h3 id="destinationTitle"></h3>
+  <p id="destinationDescription"></p>
+  <div class="destination-modal-links">
+   <a id="destinationPhotos" target="_blank" rel="noopener noreferrer" data-es="Ver fotografías ↗" data-en="View photos ↗">Ver fotografías ↗</a>
+   <a id="destinationMap" target="_blank" rel="noopener noreferrer" data-es="Ver ubicación y ruta ↗" data-en="Location & directions ↗">Ver ubicación y ruta ↗</a>
+   <a id="destinationInfo" target="_blank" rel="noopener noreferrer" data-es="Información turística ↗" data-en="Tourism information ↗">Información turística ↗</a>
+  </div>
+  <p class="destination-note" data-es="Las rutas y tiempos pueden variar según el tráfico y el punto exacto de salida. Revisa el mapa antes de iniciar el recorrido." data-en="Routes and travel times may vary with traffic and the exact starting point. Check the map before setting out.">Las rutas y tiempos pueden variar según el tráfico y el punto exacto de salida. Revisa el mapa antes de iniciar el recorrido.</p>
+ </div>
+</div>
+</div></section>
+<section class="food" id="sabores"><div class="wrap">
+<div class="section-kicker" data-es="SABORES LOCALES" data-en="LOCAL FLAVORS">SABORES LOCALES</div>
+<h2 class="section-title" data-es="La experiencia también se disfruta en la mesa." data-en="The experience is also about good food.">La experiencia también se disfruta en la mesa.</h2>
+<div class="food-card"><p data-es="Una opción de entrega de comida local compartida para facilitar la estadía. Los huéspedes pueden consultar directamente los números que aparecen en el anuncio." data-en="A local food delivery option shared to make your stay easier. Guests can contact the numbers shown in the flyer directly.">Una opción de entrega de comida local compartida para facilitar la estadía. Los huéspedes pueden consultar directamente los números que aparecen en el anuncio.</p><img class="delivery-image" src="assets/delivery-comida.jpg" alt="Información de contacto de servicio local de entrega de comida" loading="lazy"></div>
+</div></section>
+<section class="booking" id="reservas"><div class="wrap">
+<div class="section-kicker" data-es="EMPIEZA A PLANEAR" data-en="START PLANNING">EMPIEZA A PLANEAR</div>
+<h2 class="section-title" data-es="Tu próxima escapada comienza aquí." data-en="Your next getaway starts here.">Tu próxima escapada comienza aquí.</h2>
+<p class="section-copy" data-es="¿Quieres conocer disponibilidad, tarifas o detalles de la estancia? Escríbenos para recibir información sobre Manta Sky." data-en="Would you like to check availability, rates or stay details? Contact us for information about Manta Sky.">¿Quieres conocer disponibilidad, tarifas o detalles de la estancia? Escríbenos para recibir información sobre Manta Sky.</p>
+<div class="actions"><span class="btn" style="opacity:.78;cursor:default" data-es="CONTACTO PRÓXIMAMENTE" data-en="CONTACT DETAILS COMING SOON">CONTACTO PRÓXIMAMENTE</span></div>
+<div class="contact-note" data-es="Los datos de contacto y el enlace de reservas se activarán al confirmar el número oficial." data-en="Contact details and the booking link will be activated once the official number is confirmed.">Los datos de contacto y el enlace de reservas se activarán al confirmar el número oficial.</div>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><div class="footer-brand"><img src="assets/logo.webp" alt="Manta Sky"><span>Live the Moment, Vive Manta.</span></div><div class="footer-small">PUNTA ARRECIFE · JARAMIJÓ · MANABÍ · ECUADOR<br>© <span id="year"></span> MANTA SKY</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const buttons=document.querySelectorAll('.lang button');
+let currentSiteLanguage='es';
+function setLang(lang){
+ currentSiteLanguage=(lang==='en'?'en':'es');
+ document.documentElement.setAttribute('lang',currentSiteLanguage);
+ document.title=currentSiteLanguage==='en'?'Manta Sky | Live the Moment':'Manta Sky | Live the Moment, Vive Manta';
+ document.querySelectorAll('[data-es][data-en]').forEach(el=>{
+   const translated=el.getAttribute('data-'+currentSiteLanguage);
+   if(translated!==null)el.innerHTML=translated;
+ });
+ buttons.forEach(b=>b.classList.toggle('active',b.dataset.lang===currentSiteLanguage));
+ if(typeof refreshOpenDestinationLanguage==='function')refreshOpenDestinationLanguage();
+}
+buttons.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+const destinationData={
+ elsombrerito:{nameEs:"El Sombrerito",nameEn:"El Sombrerito",
+  es:"En la parroquia Machalilla, este sendero natural ofrece miradores con vistas panorámicas del océano Pacífico, vegetación de bosque seco y observación de aves marinas. Es una opción para caminar, tomar fotografías y conocer el paisaje costero. El sendero se encuentra en el entorno del Parque Nacional Machalilla.",
+  en:"In Machalilla parish, this nature trail offers viewpoints over the Pacific Ocean, dry-forest vegetation and opportunities to observe seabirds. It is a good option for walking, photography and enjoying the coastal landscape. The trail is within the Machalilla National Park area.",
+  map:"https://www.google.com/maps/search/?api=1&query=Sendero+El+Sombrerito+Machalilla+Manabi+Ecuador",
+  info:"https://machalillaturismo.com/sendero-el-sombrerito/"
+ },
+ salango:{nameEs:"Salango",nameEn:"Salango",
+  es:"Salango combina playa, comunidad pesquera, naturaleza y patrimonio cultural. Una visita puede incluir la playa y el Centro de Investigaciones y Museo Salango, con exhibiciones sobre miles de años de historia y arqueología de la región.",
+  en:"Salango combines a beach, fishing-community culture, nature and heritage. Visitors can enjoy the beach and the Salango Research Center and Museum, with exhibits about thousands of years of regional history and archaeology.",
+  map:"https://www.google.com/maps/search/?api=1&query=Salango+Manabi+Ecuador",
+  info:"https://cimsalango.ec/"
+ },
+ puertolopez:{nameEs:"Puerto López",nameEn:"Puerto López",
+  es:"Puerto López es un puerto pesquero y una base para explorar el sur de Manabí. Desde aquí se organizan experiencias de navegación, avistamiento de ballenas en temporada, visitas a Isla de la Plata, snorkel, buceo y recorridos por el Parque Nacional Machalilla.",
+  en:"Puerto López is a fishing port and a gateway to southern Manabí. Visitors can arrange boat trips, seasonal whale watching, Isla de la Plata excursions, snorkeling, diving and tours in Machalilla National Park.",
+  map:"https://www.google.com/maps/search/?api=1&query=Puerto+Lopez+Manabi+Ecuador",
+  info:"https://visitapuertolopez.com/"
+ },
+ arcodelamor:{nameEs:"El Arco del Amor",nameEn:"The Arch of Love",
+  es:"El Arco del Amor es una formación rocosa natural en la playa de Tasaste, cantón Jama. Es uno de los íconos paisajísticos del norte de Manabí y un lugar atractivo para fotografía y contemplación del litoral. Por su ubicación, conviene planificarlo como una excursión de día completo desde Jaramijó.",
+  en:"The Arco del Amor is a natural rock formation on Tasaste beach in Jama canton. It is one of northern Manabí's scenic landmarks and a striking place for photography and coastal views. Because of its location, plan it as a full-day trip from Jaramijó.",
+  map:"https://www.google.com/maps/search/?api=1&query=Arco+del+Amor+Tasaste+Jama+Manabi+Ecuador",
+  info:"https://jama.gob.ec/jama-turismo/"
+ },
+ ayampe:{nameEs:"Ayampe",nameEn:"Ayampe",
+  es:"Ayampe es conocida por su ambiente tranquilo, sus olas para surf y su entorno natural entre mar, río y bosque húmedo. También ofrece caminatas, yoga, observación de aves y gastronomía local. Es una playa reconocida por el turismo sostenible.",
+  en:"Ayampe is known for its relaxed atmosphere, surf waves and natural setting between the ocean, river and humid forest. Visitors can also enjoy walks, yoga, birdwatching and local food. It is recognized for sustainable beach tourism.",
+  map:"https://www.google.com/maps/search/?api=1&query=Playa+Ayampe+Manabi+Ecuador",
+  info:"https://www.ayampe.info/"
+ },
+ canaveral:{nameEs:"Cañaveral",nameEn:"Cañaveral Beach",
+  es:"Cañaveral se mantiene en la guía como destino recomendado. Como el nombre puede corresponder a más de un sector costero, el mapa abre una búsqueda para confirmar el punto exacto antes de compartir indicaciones con los huéspedes. Se recomienda validar la playa específica y sus servicios antes de publicar distancias o actividades.",
+  en:"Cañaveral remains in the guide as a recommended destination. Since the name may refer to more than one coastal area, the map opens a search so guests can confirm the exact location before following directions. Confirm the specific beach and available services before publishing distances or activities.",
+  map:"https://www.google.com/maps/search/?api=1&query=Playa+Canaveral+Manabi+Ecuador",
+  info:"https://www.manabi.gob.ec/"
+ },
+ canoa:{nameEs:"Canoa · Skydive Garrapateros",nameEn:"Canoa · Skydive Garrapateros",
+  es:"Canoa ofrece una extensa playa de arena y actividades como surf, clases de surf, parapente desde los acantilados, paseos a caballo y gastronomía frente al mar. En el sector también opera Skydive Ecuador Garrapateros, con saltos desde el Aeropuerto Los Perales de San Vicente; consulta directamente al operador para disponibilidad y requisitos.",
+  en:"Canoa offers a long sandy beach and activities such as surfing, surf lessons, paragliding from the cliffs, horseback riding and beachfront dining. Skydive Ecuador Garrapateros also operates in the area, with jumps from Los Perales Airport in San Vicente; contact the operator directly for availability and requirements.",
+  map:"https://www.google.com/maps/search/?api=1&query=Playa+Canoa+San+Vicente+Manabi+Ecuador",
+  info:"https://sanvicente.gob.ec/playa-canoa/",
+  extra:"https://skydiveecuadorgarrapateros.com/contactos/"
+ },
+ sanlorenzo:{nameEs:"Playa San Lorenzo",nameEn:"San Lorenzo Beach",
+  es:"Playa San Lorenzo, al sur de Manta, destaca por su costa amplia, acantilados, formaciones rocosas y vistas al océano. Cerca se encuentra el Faro de San Lorenzo, con un sendero y mirador panorámico. En temporada, desde la zona se pueden observar ballenas jorobadas.",
+  en:"San Lorenzo Beach, south of Manta, is known for its wide shoreline, cliffs, rock formations and ocean views. The San Lorenzo Lighthouse nearby offers a trail and panoramic viewpoint. Humpback whales may be seen from the area during the season.",
+  map:"https://www.google.com/maps/search/?api=1&query=Playa+San+Lorenzo+Manta+Manabi+Ecuador",
+  info:"https://www.gadsanlorenzomanta.gob.ec/page/historia-actual/"
+ },
+ machalilla:{nameEs:"Parque Nacional Machalilla",nameEn:"Machalilla National Park",
+  es:"El Parque Nacional Machalilla protege ecosistemas terrestres y marinos del sur de Manabí. Entre sus atractivos están la playa Los Frailes, senderos naturales, miradores, islotes y excursiones marítimas como Isla de la Plata. Es ideal para quienes disfrutan de naturaleza, caminatas, observación de fauna y mar.",
+  en:"Machalilla National Park protects terrestrial and marine ecosystems in southern Manabí. Highlights include Los Frailes beach, nature trails, viewpoints, small islands and boat excursions such as Isla de la Plata. It is ideal for nature lovers, hiking, wildlife watching and ocean activities.",
+  map:"https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Machalilla+Manabi+Ecuador",
+  info:"https://www.ambiente.gob.ec/wp-content/uploads/downloads/2025/01/COSTA-3.pdf"
+ }
+};
+const destinationModal=document.getElementById('destinationModal');
+const destinationTitle=document.getElementById('destinationTitle');
+const destinationDescription=document.getElementById('destinationDescription');
+const destinationPhotos=document.getElementById('destinationPhotos');
+const destinationMap=document.getElementById('destinationMap');
+const destinationInfo=document.getElementById('destinationInfo');
+let currentDestinationKey=null;
+function refreshOpenDestinationLanguage(){
+ if(!currentDestinationKey)return;
+ const item=destinationData[currentDestinationKey]; if(!item)return;
+ const lang=currentSiteLanguage;
+ const title=lang==='en'?item.nameEn:item.nameEs;
+ destinationTitle.textContent=title;
+ destinationDescription.textContent=item[lang];
+ const photoQuery=(lang==='en'?'Photos of ':'Fotos de ')+title+' Manabi Ecuador';
+ destinationPhotos.href='https://www.google.com/search?tbm=isch&hl='+lang+'&q='+encodeURIComponent(photoQuery);
+ destinationMap.href=item.map;
+ destinationInfo.href=item.info;
+}
+function openDestination(key){
+ if(!destinationData[key])return;
+ currentDestinationKey=key;
+ refreshOpenDestinationLanguage();
+ destinationModal.hidden=false;
+ document.body.style.overflow='hidden';
+ destinationModal.querySelector('.destination-close').focus();
+}
+function closeDestination(){
+ destinationModal.hidden=true;
+ document.body.style.overflow='';
+ currentDestinationKey=null;
+}
+document.querySelectorAll('[data-destination]').forEach(button=>button.addEventListener('click',()=>openDestination(button.dataset.destination)));
+destinationModal.querySelectorAll('[data-close-destination]').forEach(el=>el.addEventListener('click',closeDestination));
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!destinationModal.hidden)closeDestination();});
+
+</script>
+</body></html>
